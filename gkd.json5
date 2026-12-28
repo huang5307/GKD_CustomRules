@@ -2,7 +2,12 @@
   id: 20261227,
   name: '自訂 GKD 規則',
   version: 1,
-  author: 'custom',
+  author: 'huang5307',
+  updateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
+  checkUpdateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
+  supportUri: 'https://github.com/huang5307/GKD_CustomRules',
+  categories: [],
+  globalGroups: [],
   apps: [
     {
       id: 'com.tencent.mm',
