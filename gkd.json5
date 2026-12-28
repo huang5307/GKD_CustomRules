@@ -1,7 +1,7 @@
 {
   id: 20261227,
   name: '自訂 GKD 規則',
-  version: 1,
+  version: 2,
   author: 'huang5307',
   updateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
   checkUpdateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
@@ -16,13 +16,13 @@
         {
           key: 1,
           name: '功能類-自動允許開啟 HTTP 捷徑',
-          desc: '分享文章到 HTTP 捷徑時，自動點擊「即將離開微信，開啟「HTTP 捷徑」。」彈窗的「允許」按鈕',
+          desc: '分享文章到 HTTP 捷徑時，自動點擊「即將離開微信／WeChat，開啟「HTTP 捷徑」。」彈窗的「允許」按鈕',
           rules: [
             {
               key: 0,
               fastQuery: true,
               matches: [
-                'TextView[text="即將離開微信，開啟「HTTP 捷徑」。"]',
+                'TextView[text="即將離開微信，開啟「HTTP 捷徑」。" || text="即將離開 WeChat，開啟「HTTP 捷徑」。"]',
                 'Button[vid="mm_alert_ok_btn"][text="允許"][clickable=true]',
               ],
             },
