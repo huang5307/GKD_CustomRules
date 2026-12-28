@@ -1,0 +1,11 @@
+# 快照與截圖僅保留在本地，不推送到 GitHub
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# 系統暫存檔
+Thumbs.db
+.DS_Store
+desktop.ini
