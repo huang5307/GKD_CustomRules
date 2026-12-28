@@ -1,10 +1,10 @@
 {
   id: 20261227,
   name: '自訂 GKD 規則',
-  version: 3,
+  version: 4,
   author: 'huang5307',
-  updateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
-  checkUpdateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
+  updateUrl: 'https://fastly.jsdelivr.net/gh/huang5307/GKD_CustomRules@main/gkd.json5',
+  checkUpdateUrl: 'https://fastly.jsdelivr.net/gh/huang5307/GKD_CustomRules@main/gkd.json5',
   supportUri: 'https://github.com/huang5307/GKD_CustomRules',
   categories: [],
   globalGroups: [],
