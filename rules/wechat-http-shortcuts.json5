@@ -9,7 +9,7 @@
       rules: [
         {
           key: 0,
-          fastQuery: true,
+          matchRoot: true,
           matches: [
             'TextView[text="即將離開微信，開啟「HTTP 捷徑」。" || text="即將離開 WeChat，開啟「HTTP 捷徑」。"]',
             'Button[vid="mm_alert_ok_btn"][text="允許"][clickable=true]',

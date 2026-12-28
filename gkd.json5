@@ -1,7 +1,7 @@
 {
   id: 20261227,
   name: '自訂 GKD 規則',
-  version: 2,
+  version: 3,
   author: 'huang5307',
   updateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
   checkUpdateUrl: 'https://raw.githubusercontent.com/huang5307/GKD_CustomRules/main/gkd.json5',
@@ -20,7 +20,7 @@
           rules: [
             {
               key: 0,
-              fastQuery: true,
+              matchRoot: true,
               matches: [
                 'TextView[text="即將離開微信，開啟「HTTP 捷徑」。" || text="即將離開 WeChat，開啟「HTTP 捷徑」。"]',
                 'Button[vid="mm_alert_ok_btn"][text="允許"][clickable=true]',
